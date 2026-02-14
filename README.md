@@ -5,7 +5,7 @@
 
 ## 🎥 Introduction Video
 
-👉 [Watch my introduction video on (https://drive.google.com/file/d/17IYtx194YogwWP2rWDiETLkNt7CpJgIL/view?usp=sharing)](#)
+👉 Watch my introduction video on : [https://drive.google.com/file/d/17IYtx194YogwWP2rWDiETLkNt7CpJgIL/view?usp=sharing]
 
 ## 👩‍💻 About Me
 
